@@ -57,21 +57,21 @@ SQLite, accessed through JDBC. Five tables — see `schema.sql` for the full DDL
 
 ```
 src/
-  KeyValue.java          # Generic key-value pair, used by the hash table and priority queue
+  Category.java          # Category record
+  DatabaseConnect.java   # All SQLite queries
+  Facility.java          # Facility record
+  FacilityConnection.java# Links between facilities record
+  Graph.java             # Adjacency-list graph and Dijkstra's algorithm
   HashTable.java         # Generic hash table
+  KeyValue.java          # Generic key-value pair, used by the hash table and priority queue
+  Menu.java              # Text-based menu and program entry point
+  NavigationHistory.java # Saved route record
   PriorityQueue.java     # Priority queue as a doubly linked list
   Stack.java             # Stack, used to reverse a route
-  Graph.java             # Adjacency-list graph and Dijkstra's algorithm
-  Facility.java          # Facility record
-  Category.java          # Category record
-  FacilityConnection.java
-  NavigationHistory.java # Saved route record
-  DatabaseConnect.java   # All SQLite queries
-  Menu.java              # Text-based menu and program entry point
-schema.sql               # Database schema — the .db file is built from this
-README.md
-LICENSE
 .gitignore
+LICENSE
+README.md
+schema.sql               # Database schema — the .db file is built from this
 ```
 
 ## How to run
