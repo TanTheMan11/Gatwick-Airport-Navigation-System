@@ -1,6 +1,6 @@
 # Gatwick Airport Navigator
 
-A navigation system for a frequent flyer at Gatwick Airport's South Terminal, built as an A-level Computer Science NEA in Java and SQL (March–November 2025).
+A navigation system for a frequent flyer at Gatwick Airport's South Terminal, built in Java and SQL.
 
 Airport maps show where facilities are, but not the fastest way between them, or how long it will take. This system models the Check-in & Departures Landside on Level 20 as a weighted graph of 20 facilities, with edge weights in walking minutes, and finds the shortest route between any two facilities.
 
@@ -111,7 +111,3 @@ Invalid menu choices, facility IDs and dates are rejected with an error message 
 - Text-based interface only
 - Times are estimates from the map scale, not measured walking times
 - Possible extensions: a graphical map view, live flight data, step-free routing, and measured rather than estimated edge weights
-
-## Context
-
-Built for Mr Wilbur Armstrong, a fictional frequent-flyer client in the NEA brief: a consultant who flies mostly from Gatwick, finds the terminal maps hard to use under time pressure, and liked the way airport staff guide him facility by facility. The system automates that staff guidance.
