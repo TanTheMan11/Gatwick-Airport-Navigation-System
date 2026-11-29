@@ -1,6 +1,6 @@
 # Gatwick Airport Navigator
 
-A navigation system for a frequent flyer at Gatwick Airport's South Terminal, built in Java and SQL.
+A navigation system for a frequent flyer at Gatwick Airport's South Terminal, built as an A-level Computer Science NEA in Java and SQL (March–November 2025).
 
 Airport maps show where facilities are, but not the fastest way between them, or how long it will take. This system models the Check-in & Departures Landside on Level 20 as a weighted graph of 20 facilities, with edge weights in walking minutes, and finds the shortest route between any two facilities.
 
@@ -83,14 +83,15 @@ Prerequisites: Java, the SQLite JDBC driver, and `sqlite3` to create the databas
    sqlite3 "Gatwick Airport Navigator Database.db" < schema.sql
    ```
    Then populate `Facility`, `FacilityConnection`, `Category` and `FacilityCategory` with the airport data. `NavigationHistory` is populated by the program as routes are calculated.
-2. Compile the source:
+2. Compile the source (from the repository root):
    ```
    javac src/*.java
    ```
-3. Run the program:
+3. Run the program (from the repository root). The classes are in package `src`, so the main class is `src.Menu`, and the SQLite JDBC driver needs to be on the classpath at runtime:
    ```
-   java -cp src Menu
+   java -cp .:sqlite-jdbc-3.XX.X.jar src.Menu
    ```
+   On Windows, use `;` instead of `:` in the classpath.
 4. Use the text menu:
    - `1` View facilities — all, by category, a specific facility, or only those open now
    - `2` Find shortest route — pick a starting facility and a destination by ID
@@ -110,3 +111,7 @@ Invalid menu choices, facility IDs and dates are rejected with an error message 
 - Text-based interface only
 - Times are estimates from the map scale, not measured walking times
 - Possible extensions: a graphical map view, live flight data, step-free routing, and measured rather than estimated edge weights
+
+## Context
+
+Built for Mr Wilbur Armstrong, a fictional frequent-flyer client in the NEA brief: a consultant who flies mostly from Gatwick, finds the terminal maps hard to use under time pressure, and liked the way airport staff guide him facility by facility. The system automates that staff guidance.

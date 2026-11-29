@@ -1,0 +1,25 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+/bin/
+/out/
+/target/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Local database — the schema is in schema.sql, the database itself is built from it
+*.db
+*.sqlite
+*.sqlite3
